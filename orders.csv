@@ -1,0 +1,7 @@
+order_id,customer_id,order_date,order_status,total_amount,shipping_method
+O5001,C1001,2024-08-05,Shipped,229.49,Ground
+O5002,C1003,2024-08-12,Processing,557.99,2-Day
+O5003,C1004,2024-08-14,Delivered,408.98,Ground
+O5004,C1002,2024-08-18,Delivered,358.98,Express
+
+

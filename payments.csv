@@ -1,0 +1,7 @@
+payment_id,order_id,payment_date,payment_method,amount,payment_status,transaction_id
+PM7001,O5001,2024-08-05,Credit Card,229.49,Captured,TRX-781245
+PM7002,O5002,2024-08-12,Digital Wallet,557.99,Authorized,TRX-781512
+PM7003,O5003,2024-08-14,Buy Now Pay Later,408.98,Captured,TRX-781833
+PM7004,O5004,2024-08-18,Debit Card,358.98,Captured,TRX-782044
+
+

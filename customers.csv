@@ -1,0 +1,8 @@
+customer_id,first_name,last_name,email,city,state,signup_date,loyalty_tier
+C1001,Amelia,Jones,amelia.jones@example.com,Austin,TX,2022-03-14,Gold
+C1002,Bryce,Nguyen,bryce.nguyen@example.com,Seattle,WA,2021-11-02,Silver
+C1003,Chloe,Martinez,chloe.martinez@example.com,Denver,CO,2023-01-25,Platinum
+C1004,Devon,Patel,devon.patel@example.com,Chicago,IL,2020-07-19,Silver
+C1005,Elena,Rossi,elena.rossi@example.com,Miami,FL,2022-09-05,Bronze
+
+
